@@ -1,0 +1,643 @@
+/* ===== NETFLIX-STYLE MOVIE RECOMMENDER ===== */
+body.movie-page {
+    background-color: #141414;
+    color: #fff;
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.movie-page .navbar {
+    background: linear-gradient(to bottom, rgba(0,0,0,0.7) 10%, transparent);
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    transition: background-color 0.4s;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+
+.movie-page .navbar.scrolled {
+    background-color: #141414;
+}
+
+.movie-page .navbar-brand {
+    color: #e50914;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.movie-page .nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.movie-page .nav-links a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.movie-page .nav-links a:hover {
+    color: #b3b3b3;
+}
+
+.movie-page .hero {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+    position: relative;
+}
+
+.movie-page .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(to right, #141414 30%, transparent);
+    z-index: 1;
+}
+
+.movie-page .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 40%;
+}
+
+.movie-page .hero-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.movie-page .hero-description {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.movie-page .hero-button {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.movie-page .hero-button:hover {
+    background-color: #f40612;
+}
+
+/* Movie Rows & Cards */
+.movie-page .movie-row {
+    padding: 30px 50px;
+    position: relative;
+}
+
+.movie-page .row-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.movie-page .movie-slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px 0;
+    scrollbar-width: none;
+}
+
+.movie-page .movie-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.movie-page .movie-card {
+    min-width: 220px;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.movie-page .movie-card:hover {
+    transform: scale(1.1);
+    z-index: 10;
+}
+
+.movie-page .movie-poster {
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.movie-page .movie-info {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    padding: 20px 10px 10px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.movie-page .movie-card:hover .movie-info {
+    opacity: 1;
+}
+
+.movie-page .movie-title {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.movie-page .movie-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #b3b3b3;
+}
+
+/* ====== SEARCH & RECOMMENDATION ====== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ====== SEARCH & RECOMMENDATION ====== */
+.search-section {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.search-form, .recommend-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-input, .recommend-input {
+    height: 40px;
+    padding: 0 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    vertical-align: middle;
+    line-height: 1;
+}
+
+.search-button, .recommend-button {
+    height: 40px;
+    padding: 0 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    vertical-align: middle;
+    background-color: #e50914;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    line-height: 1;
+}
+
+.search-button:hover, .recommend-button:hover {
+    background-color: #f40612;
+}
+
+
+
+/* ====== MOVIE GRID CARDS (explore, search results) ====== */
+.movies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie-card {
+    width: 200px;
+    background-color: #fff;
+    color: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 1px solid #ccc;
+    position: relative;
+}
+
+.movie-actions {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+}
+
+.playlist-btn {
+    font-size: 12px;
+    padding: 2px 8px;
+    background: #4CAF50;
+    color: white;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+.in-playlist {
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.movie-info {
+    padding: 10px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.movie-genre, .movie-description {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.movie-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.movie-rating {
+    font-size: 12px;
+}
+
+.rating-value {
+    font-weight: bold;
+    color: #FF9800;
+}
+
+.rating-form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.rating-select {
+    font-size: 12px;
+    padding: 2px;
+}
+
+.rate-button {
+    font-size: 12px;
+    padding: 2px 6px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.admin-actions {
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.edit-link, .delete-link {
+    text-decoration: none;
+    margin-right: 8px;
+}
+
+.edit-link {
+    color: #2196F3;
+}
+
+.delete-link {
+    color: #f44336;
+}
+
+.trailer-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 12px;
+    color: #2196F3;
+    text-decoration: none;
+}
+
+/* ===== ADD MOVIE BUTTON ===== */
+.add-movie {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.add-movie-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* ===== REMOVE FROM PLAYLIST BUTTON ===== */
+.remove-btn {
+    background-color: #e74c3c;
+    color: rgb(225, 214, 214);
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #c0392b;
+}
+
+/* ===== MODAL STYLES ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    overflow: hidden;
+}
+
+.modal-content {
+    background-color: #fff;
+    color: #222;
+    margin: 5% auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 80vh;
+    overflow-y: auto;
+    border-radius: 8px;
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    color: #333;
+    cursor: pointer;
+}
+
+.navbar-right {
+    display: flex;
+    flex-direction: row; /* Ensure items align horizontally */
+    align-items: center;
+    gap: 20px; /* Optional: controls spacing between "My Playlist" and "Logout" */
+}
+
+.movie-card-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    width: 100%;
+  }
+  
+  .movie-card-buttons form {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .remove-btn {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;         /* More rounding for a smoother edge */
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    margin: 12px auto 8px auto;  /* Adds space around the button */
+    display: block;             /* Ensures it respects margin auto */
+    width: 80%;                 /* Prevents edge overflow */
+    box-sizing: border-box;     /* Includes padding inside width */
+  }
+  
+  
+  .remove-btn:hover {
+    background-color: #c0392b;
+  }
+  
+
+/* ===== RESPONSIVENESS ===== */
+@media (max-width: 768px) {
+    .movie-image {
+        height: 80px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .navbar a {
+        margin: 0;
+    }
+
+    .search-section {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .modal-content {
+        width: 90%;
+        max-height: 85vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .movie-title {
+        font-size: 12px;
+    }
+
+    .movie-image {
+        height: 70px;
+    }
+
+    .movies {
+        gap: 10px;
+    }
+}
+
+/* ===== SIGNUP & LOGIN FORM STYLES ===== */
+.signup-page, .login-page {
+    background-color: #141414;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container {
+    background-color: #1c1c1c;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    max-width: 400px;
+    width: 100%;
+}
+
+.form-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #e50914;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #333;
+    color: white;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #e50914;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #f40612;
+}
+
+.form-container a {
+    color: #e50914;
+    text-decoration: none;
+}
+
+.form-container a:hover {
+    text-decoration: underline;
+}
+
+/* ===== SIGNUP & LOGIN PAGE STYLING ===== */
+body.signup-page {
+    background-color: #141414;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.form-container {
+    background-color: #1f1f1f;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-container h1 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #e50914;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+    background-color: #f40612;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+    width: 100%;
+}
+
+

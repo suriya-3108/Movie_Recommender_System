@@ -1,0 +1,608 @@
+[
+    {
+        "id": 1,
+        "name": "Inception",
+        "picture": "static/images/inception.jpg",
+        "genre": "Sci-Fi",
+        "cast": "Leonardo DiCaprio, Joseph Gordon-Levitt",
+        "cast_picture": "static/images/inception_cast.jpg",
+        "description": "A thief who steals corporate secrets through the use of dream-sharing technology.",
+        "ratings": 8.8,
+        "trailer_link": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 2.0
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "The Dark Knight",
+        "picture": "static/images/dark_knight.jpg",
+        "genre": "Action",
+        "cast": "Christian Bale, Heath Ledger",
+        "cast_picture": "static/images/dark_knight_cast.jpg",
+        "description": "When the menace known as the Joker emerges, Batman must confront chaos.",
+        "ratings": 9.0,
+        "trailer_link": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Avengers: Endgame",
+        "picture": "static/images/avengers_endgame.jpg",
+        "genre": "Sci-Fi",
+        "cast": "Robert Downey Jr., Chris Evans, Scarlett Johansson",
+        "cast_picture": "static/images/endgame_cast.jpg",
+        "description": "After the devastating events of Infinity War, the Avengers assemble once more to reverse Thanos' actions and restore balance to the universe.",
+        "ratings": 8.4,
+        "trailer_link": "https://www.youtube.com/watch?v=TcMBFSGVi1c",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "The Shawshank Redemption",
+        "picture": "static/images/shawshank.jpg",
+        "genre": "Drama",
+        "cast": "Tim Robbins, Morgan Freeman",
+        "cast_picture": "static/images/shawshank_cast.jpg",
+        "description": "Two imprisoned men bond over several years, finding solace and eventual redemption through acts of common decency.",
+        "ratings": 9.3,
+        "trailer_link": "https://www.youtube.com/watch?v=6hB3S9bIaco",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.0
+            },
+            {
+                "username": "vishva",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "RRR",
+        "picture": "static/images/rrr.jpg",
+        "genre": "Action",
+        "language": "Telugu",
+        "cast": "N.T. Rama Rao Jr., Ram Charan",
+        "cast_picture": "static/images/rrr_cast.jpg",
+        "description": "A fictional story about two Indian revolutionaries and their journey away from home before they started fighting for their country.",
+        "ratings": 8.0,
+        "trailer_link": "https://www.youtube.com/watch?v=fsT1SyTZJbw",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Spirited Away",
+        "picture": "static/images/spirited_away.jpg",
+        "genre": "Animation",
+        "language": "Japanese",
+        "cast": "Rumi Hiiragi, Miyu Irino",
+        "cast_picture": "static/images/spirited_cast.jpg",
+        "description": "A young girl wanders into a world ruled by gods, witches, and spirits.",
+        "ratings": 8.6,
+        "trailer_link": "https://www.youtube.com/watch?v=ByXuk9QqQkk",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Dangal",
+        "picture": "static/images/dangal.jpg",
+        "genre": "Sports",
+        "language": "Hindi",
+        "cast": "Aamir Khan, Sakshi Tanwar",
+        "cast_picture": "static/images/dangal_cast.jpg",
+        "description": "Former wrestler trains his daughters to become world-class wrestlers.",
+        "ratings": 8.4,
+        "trailer_link": "https://www.youtube.com/watch?v=x_7YlGv9u1g",
+        "user_ratings": [
+            {
+                "username": "vishva",
+                "rating": 5.0
+            },
+            {
+                "username": "suriya",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "The Godfather",
+        "picture": "static/images/godfather.jpg",
+        "genre": "Crime",
+        "cast": "Marlon Brando, Al Pacino",
+        "cast_picture": "static/images/godfather_cast.jpg",
+        "description": "The aging patriarch of an organized crime dynasty transfers control to his reluctant son.",
+        "ratings": 9.2,
+        "trailer_link": "https://www.youtube.com/watch?v=sY1S34973zA"
+    },
+    {
+        "id": 9,
+        "name": "Crouching Tiger, Hidden Dragon",
+        "picture": "static/images/crouching_tiger.jpg",
+        "genre": "Martial Arts",
+        "language": "Mandarin",
+        "cast": "Chow Yun-fat, Michelle Yeoh",
+        "cast_picture": "static/images/crouching_cast.jpg",
+        "description": "A young Chinese warrior steals a sword and escapes into a world of romantic adventure.",
+        "ratings": 7.9,
+        "trailer_link": "https://www.youtube.com/watch?v=4xPC1lEJ6Mg",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Pulp Fiction",
+        "picture": "static/images/pulp_fiction.jpg",
+        "genre": "Crime",
+        "cast": "John Travolta, Uma Thurman",
+        "cast_picture": "static/images/pulp_cast.jpg",
+        "description": "The lives of two mob hitmen, a boxer, and a gangster's wife intertwine in four tales of violence and redemption.",
+        "ratings": 8.9,
+        "trailer_link": "https://www.youtube.com/watch?v=s7EdQ4FqbhY",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "The Matrix",
+        "picture": "static/images/matrix.jpg",
+        "genre": "Sci-Fi",
+        "cast": "Keanu Reeves, Laurence Fishburne",
+        "cast_picture": "static/images/matrix_cast.jpg",
+        "description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+        "ratings": 8.7,
+        "trailer_link": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Avatar",
+        "picture": "static/images/avatar.jpg",
+        "genre": "Sci-Fi",
+        "cast": "Sam Worthington, Zoe Saldana",
+        "cast_picture": "static/images/avatar_cast.jpg",
+        "description": "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.",
+        "ratings": 7.8,
+        "trailer_link": "https://www.youtube.com/watch?v=5PSNL1qE6VY",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "The Lion King",
+        "picture": "static/images/lion_king.jpg",
+        "genre": "Animation",
+        "cast": "Matthew Broderick, Jeremy Irons",
+        "cast_picture": "static/images/lion_king_cast.jpg",
+        "description": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+        "ratings": 8.5,
+        "trailer_link": "https://www.youtube.com/watch?v=4sj1MT05lAA",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Interstellar",
+        "picture": "static/images/interstellar.jpg",
+        "genre": "Sci-Fi",
+        "cast": "Matthew McConaughey, Anne Hathaway",
+        "cast_picture": "static/images/interstellar_cast.jpg",
+        "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+        "ratings": 8.6,
+        "trailer_link": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.7
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Forrest Gump",
+        "picture": "static/images/forrest_gump.jpg",
+        "genre": "Drama",
+        "cast": "Tom Hanks, Robin Wright",
+        "cast_picture": "static/images/forrest_gump_cast.jpg",
+        "description": "The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other historical events unfold from the perspective of an Alabama man with an extraordinary ability to run.",
+        "ratings": 8.8,
+        "trailer_link": "https://www.youtube.com/watch?v=bLvqoHBptjg",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Gladiator",
+        "picture": "static/images/gladiator.jpg",
+        "genre": "Action",
+        "cast": "Russell Crowe, Joaquin Phoenix",
+        "cast_picture": "static/images/gladiator_cast.jpg",
+        "description": "A former Roman general sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+        "ratings": 8.5,
+        "trailer_link": "https://www.youtube.com/watch?v=owK1qxDselE",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "The Prestige",
+        "picture": "static/images/prestige.jpg",
+        "genre": "Drama",
+        "cast": "Christian Bale, Hugh Jackman",
+        "cast_picture": "static/images/prestige_cast.jpg",
+        "description": "Two magicians engage in a bitter rivalry, each trying to best the other's tricks, leading to tragic consequences.",
+        "ratings": 8.5,
+        "trailer_link": "https://www.youtube.com/watch?v=o4gHCmQbH8E",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.6
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "The Avengers",
+        "picture": "static/images/avengers.jpg",
+        "genre": "Action",
+        "cast": "Robert Downey Jr., Chris Evans",
+        "cast_picture": "static/images/avengers_cast.jpg",
+        "description": "Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
+        "ratings": 8.0,
+        "trailer_link": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "The Social Network",
+        "picture": "static/images/social_network.jpg",
+        "genre": "Drama",
+        "cast": "Jesse Eisenberg, Andrew Garfield",
+        "cast_picture": "static/images/social_network_cast.jpg",
+        "description": "The story of how Facebook was created, and the legal battles that followed.",
+        "ratings": 8.0,
+        "trailer_link": "https://www.youtube.com/watch?v=lB95KLmpLR4",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.8
+            },
+            {
+                "username": "vishva",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Jurassic Park",
+        "picture": "static/images/jurassic_park.jpg",
+        "genre": "Sci-Fi",
+        "cast": "Sam Neill, Laura Dern",
+        "cast_picture": "static/images/jurassic_cast.jpg",
+        "description": "During a preview tour, a theme park suffers a major power breakdown that allows its cloned dinosaur exhibits to run amok.",
+        "ratings": 8.1,
+        "trailer_link": "https://www.youtube.com/watch?v=Cr9RgC1l2vI",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.2
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "name": "Good Bad Ugly",
+        "picture": "static/images/good_bad_ugly.jpg",
+        "genre": "Action",
+        "cast": "Ajith Kumar, Arun Vijay, Trisha",
+        "cast_picture": "static/images/gbu_cast.jpg",
+        "description": "Three men with contrasting personalities get entangled in a high-stakes mission that challenges their morals and loyalty.",
+        "ratings": 7.8,
+        "trailer_link": "https://www.youtube.com/watch?v=dummy_gbu_trailer",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "name": "Soorarai Pottru",
+        "picture": "static/images/soorarai_pottru.jpg",
+        "genre": "Drama",
+        "cast": "Suriya, Aparna Balamurali",
+        "cast_picture": "static/images/soorarai_cast.jpg",
+        "description": "Based on the life of Air Deccan founder, Maara dreams of launching his own airline.",
+        "ratings": 8.7,
+        "trailer_link": "https://www.youtube.com/watch?v=fa_DIwRsa9o"
+    },
+    {
+        "id": 23,
+        "name": "Vikram",
+        "picture": "static/images/vikram.jpg",
+        "genre": "Action",
+        "cast": "Kamal Haasan, Vijay Sethupathi",
+        "cast_picture": "static/images/vikram_cast.jpg",
+        "description": "A special agent returns from retirement to take down a drug cartel.",
+        "ratings": 8.4,
+        "trailer_link": "https://www.youtube.com/watch?v=OKBMCL-frPU"
+    },
+    {
+        "id": 24,
+        "name": "Kaaka Muttai",
+        "picture": "static/images/kaaka_muttai.jpg",
+        "genre": "Comedy",
+        "cast": "Vignesh, Ramesh",
+        "cast_picture": "static/images/kaaka_cast.jpg",
+        "description": "Two slum children work hard to taste pizza after seeing an ad.",
+        "ratings": 8.6,
+        "trailer_link": "https://www.youtube.com/watch?v=gaT3j7pI2_Y",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "name": "96",
+        "picture": "static/images/96.jpg",
+        "genre": "Romance",
+        "cast": "Vijay Sethupathi, Trisha",
+        "cast_picture": "static/images/96_cast.jpg",
+        "description": "Two high school sweethearts reconnect after 22 years at a reunion.",
+        "ratings": 8.6,
+        "trailer_link": "https://www.youtube.com/watch?v=7Rh2pF4KfVE"
+    },
+    {
+        "id": 26,
+        "name": "Master",
+        "picture": "static/images/master.jpg",
+        "genre": "Action",
+        "cast": "Vijay, Vijay Sethupathi",
+        "cast_picture": "static/images/master_cast.jpg",
+        "description": "A troubled professor is sent to a juvenile school to reform students.",
+        "ratings": 7.4,
+        "trailer_link": "https://www.youtube.com/watch?v=UTiXQcrLlv4",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 3.0
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "name": "Visaranai",
+        "picture": "static/images/visaranai.jpg",
+        "genre": "Crime",
+        "cast": "Dinesh, Samuthirakani",
+        "cast_picture": "static/images/visaranai_cast.jpg",
+        "description": "A brutal depiction of police brutality faced by innocent migrants.",
+        "ratings": 8.5,
+        "trailer_link": "https://www.youtube.com/watch?v=y7UjqJUMFio"
+    },
+    {
+        "id": 28,
+        "name": "Asuran",
+        "picture": "static/images/asuran.jpg",
+        "genre": "Thriller",
+        "cast": "Dhanush, Manju Warrier",
+        "cast_picture": "static/images/asuran_cast.jpg",
+        "description": "A farmer goes on the run with his son after the latter commits a murder.",
+        "ratings": 8.5,
+        "trailer_link": "https://www.youtube.com/watch?v=Xp8E1Lvj4dM",
+        "user_ratings": [
+            {
+                "username": "vishva",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "name": "Jigarthanda",
+        "picture": "static/images/jigarthanda.jpg",
+        "genre": "Crime",
+        "cast": "Siddharth, Bobby Simha",
+        "cast_picture": "static/images/jigarthanda_cast.jpg",
+        "description": "An aspiring filmmaker tries to document a gangster\u00e2\u20ac\u2122s life.",
+        "ratings": 8.3,
+        "trailer_link": "https://www.youtube.com/watch?v=03Ekz7EZnGg"
+    },
+    {
+        "id": 30,
+        "name": "Thuppakki",
+        "picture": "static/images/thuppakki.jpg",
+        "genre": "Action",
+        "cast": "Vijay, Kajal Aggarwal",
+        "cast_picture": "static/images/thuppakki_cast.jpg",
+        "description": "An army captain on vacation discovers a sleeper cell operation.",
+        "ratings": 7.9,
+        "trailer_link": "https://www.youtube.com/watch?v=sN3M7xvKjWY"
+    },
+    {
+        "id": 31,
+        "name": "The Terminal",
+        "picture": "static/images/terminal.jpg",
+        "genre": "Comedy",
+        "cast": "Tom Hanks, Catherine Zeta-Jones",
+        "cast_picture": "static/images/terminal_cast.jpg",
+        "description": "A man becomes stuck at an airport terminal after his country collapses.",
+        "ratings": 7.4,
+        "trailer_link": "https://www.youtube.com/watch?v=iZqQRmhRvyg"
+    },
+    {
+        "id": 32,
+        "name": "Pisasu",
+        "picture": "static/images/pisasu.jpg",
+        "genre": "Horror",
+        "cast": "Naga, Prayaga Martin",
+        "cast_picture": "static/images/pisasu_cast.jpg",
+        "description": "A man starts experiencing supernatural events after an accident.",
+        "ratings": 7.6,
+        "trailer_link": "https://www.youtube.com/watch?v=5IUG8JstHRg"
+    },
+    {
+        "id": 33,
+        "name": "Vedalam",
+        "picture": "static/images/vedalam.jpg",
+        "genre": "Action",
+        "cast": "Ajith Kumar, Shruti Haasan",
+        "cast_picture": "static/images/vedalam_cast.jpg",
+        "description": "A taxi driver with a past seeks revenge against criminals.",
+        "ratings": 6.4,
+        "trailer_link": "https://www.youtube.com/watch?v=yk9gnVxGpac"
+    },
+    {
+        "id": 34,
+        "name": "Raatchasan",
+        "picture": "static/images/raatchasan.jpg",
+        "genre": "Thriller",
+        "cast": "Vishnu Vishal, Amala Paul",
+        "cast_picture": "static/images/raatchasan_cast.jpg",
+        "description": "A cop investigates a series of brutal murders targeting schoolgirls.",
+        "ratings": 8.4,
+        "trailer_link": "https://www.youtube.com/watch?v=brvnjqYso9s"
+    },
+    {
+        "id": 35,
+        "name": "Karnan",
+        "picture": "static/images/karnan.jpg",
+        "genre": "Drama",
+        "cast": "Dhanush, Lal",
+        "cast_picture": "static/images/karnan_cast.jpg",
+        "description": "A fearless youngster fights against injustice in his village.",
+        "ratings": 8.1,
+        "trailer_link": "https://www.youtube.com/watch?v=EGBXIK5tz9Y"
+    },
+    {
+        "id": 36,
+        "name": "Don",
+        "picture": "static/images/don.jpg",
+        "genre": "Comedy",
+        "cast": "Sivakarthikeyan, Priyanka Mohan",
+        "cast_picture": "static/images/don_cast.jpg",
+        "description": "A college student discovers his path and passion through chaos.",
+        "ratings": 7.2,
+        "trailer_link": "https://www.youtube.com/watch?v=CR8EAC3nyXg",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 5.0
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "name": "Leo",
+        "picture": "static/images/leo.jpg",
+        "genre": "Action",
+        "cast": "Vijay, Trisha, Sanjay Dutt",
+        "cast_picture": "static/images/leo_cast.jpg",
+        "description": "A mild-mannered cafe owner is forced to confront his violent past when enemies come hunting for a man named Leo.",
+        "ratings": 7.4,
+        "trailer_link": "https://www.youtube.com/watch?v=Po3jStA673E"
+    },
+    {
+        "id": 38,
+        "name": "Pariyerum Perumal",
+        "picture": "static/images/pariyerum.jpg",
+        "genre": "Drama",
+        "cast": "Kathir, Anandhi",
+        "cast_picture": "static/images/pariyerum_cast.jpg",
+        "description": "A law student from an oppressed community battles caste discrimination.",
+        "ratings": 8.6,
+        "trailer_link": "https://www.youtube.com/watch?v=8WzUYkzbyPw"
+    },
+    {
+        "id": 39,
+        "name": "Irudhi Suttru",
+        "picture": "static/images/irudhi_suttru.jpg",
+        "genre": "Sports",
+        "cast": "R. Madhavan, Ritika Singh",
+        "cast_picture": "static/images/irudhi_cast.jpg",
+        "description": "A washed-out coach trains a fisherwoman into a boxing champion.",
+        "ratings": 8.0,
+        "trailer_link": "https://www.youtube.com/watch?v=oHgjH8vfLTU",
+        "user_ratings": [
+            {
+                "username": "suriya",
+                "rating": 4.0
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "name": "Bigil",
+        "picture": "static/images/bigil.jpg",
+        "genre": "Sports",
+        "cast": "Vijay, Nayanthara",
+        "cast_picture": "static/images/bigil_cast.jpg",
+        "description": "A former footballer turns coach to a women's team for redemption.",
+        "ratings": 6.9,
+        "trailer_link": "https://www.youtube.com/watch?v=GR-Ui8-V2M0"
+    }
+]

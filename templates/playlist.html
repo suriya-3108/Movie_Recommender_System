@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Playlist</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/logout" class="nav-link">Logout</a>
+    </div>
+    <div class="container">
+        <h1>Your Playlist</h1>
+        {% if movies %}
+            <div class="movies">
+                {% for movie in movies %}
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        <img src="{{ movie.picture }}" alt="{{ movie.name }}" class="movie-image">
+                    </div>
+                    <div class="movie-info">
+                        <h2 class="movie-title">{{ movie.name }}</h2>
+                        <p class="movie-genre">{{ movie.genre }}</p>
+                        <p class="movie-description">{{ movie.description }}</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>No movies in your playlist yet!</p>
+        {% endif %}
+    </div>
+</body>
+</html>
